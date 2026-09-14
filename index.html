@@ -3,9 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Alexis Levent — Data & Analytics Engineering</title>
+
     <style>
-        * { box-sizing: border-box; }
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             background-color: #0d0d0d;
             color: #e0e0e0;
@@ -15,10 +20,12 @@
             display: flex;
             justify-content: center;
         }
+
         .container {
             max-width: 600px;
             width: 100%;
         }
+
         h1 {
             color: #ff007f;
             font-size: 1.6rem;
@@ -26,17 +33,20 @@
             text-shadow: 0 0 10px rgba(255, 0, 127, 0.5);
             letter-spacing: 1px;
         }
+
         .subtitle {
             color: #999;
             font-size: 0.9rem;
             margin-bottom: 24px;
         }
+
         .nav-links {
             display: flex;
             gap: 12px;
             margin-bottom: 28px;
             flex-wrap: wrap;
         }
+
         .btn {
             display: inline-block;
             background: rgba(255, 0, 127, 0.05);
@@ -49,11 +59,14 @@
             border-radius: 4px;
             transition: all 0.2s ease;
         }
-        .btn:active, .btn:hover {
+
+        .btn:active,
+        .btn:hover {
             background: #ff007f;
             color: #0d0d0d;
             box-shadow: 0 0 12px rgba(255, 0, 127, 0.6);
         }
+
         .card {
             background: #141416;
             border: 1px solid #26262a;
@@ -62,23 +75,27 @@
             margin-bottom: 20px;
             border-radius: 4px;
         }
+
         .card h2 {
             color: #fff;
             font-size: 1.1rem;
             margin: 0 0 8px 0;
         }
+
         .tags {
             color: #ff007f;
             font-size: 0.75rem;
             margin-bottom: 12px;
             letter-spacing: 0.5px;
         }
+
         p {
             font-size: 0.85rem;
             line-height: 1.5;
             color: #bbb;
             margin: 0 0 16px 0;
         }
+
         .footer {
             text-align: center;
             font-size: 0.75rem;
@@ -87,33 +104,107 @@
         }
     </style>
 </head>
+
 <body>
+
     <div class="container">
+
         <h1>ALEXIS LEVENT</h1>
-        <div class="subtitle">> Data Analyst / Analytics Engineer</div>
+
+        <div class="subtitle">
+            &gt; Data Engineer / Analytics Engineer
+        </div>
 
         <div class="nav-links">
-    <a href="https://github.com/AlexisLEVENT" target="_blank" class="btn">GitHub Profile</a>
-    <a href="https://fr.linkedin.com/in/alexis-levent-795ba411b" target="_blank" class="btn">LinkedIn</a>
-    </div>
+
+            <a
+                href="https://github.com/AlexisLEVENT"
+                target="_blank"
+                class="btn"
+            >
+                GitHub Profile
+            </a>
+
+            <a
+                href="https://fr.linkedin.com/in/alexis-levent-795ba411b"
+                target="_blank"
+                class="btn"
+            >
+                LinkedIn
+            </a>
+
+        </div>
+
+
+        <!-- PROJET MLB -->
 
         <div class="card">
+
             <h2>01. Projet Baseball — Pipeline ETL & Dataviz</h2>
-            <div class="tags">PYTHON / AUTOMATION / SQL / GRAPHICS</div>
-            <p>Extraction automatique des données de performance des joueurs MLB, modélisation des statistiques et restitution graphique automatisée.</p>
-            <a href="https://github.com/AlexisLEVENT" target="_blank" class="btn">Voir le Code & Projets</a>
+
+            <div class="tags">
+                PYTHON / SQL / DUCKDB / DBT / STREAMLIT
+            </div>
+
+            <p>
+                Pipeline Data Engineering dédié à l'analyse des performances
+                des joueurs MLB : extraction des données, transformation avec
+                SQL et dbt, scoring des joueurs et restitution dans un
+                dashboard interactif.
+            </p>
+
+            <a
+                href="https://mlb-analytics-9cmzwdidgjrpb9uvdwttk3.streamlit.app"
+                target="_blank"
+                class="btn"
+            >
+                🚀 Ouvrir le Dashboard
+            </a>
+
+            <a
+                href="https://github.com/AlexisLEVENT/MLB-Analytics"
+                target="_blank"
+                class="btn"
+                style="margin-left: 8px;"
+            >
+                Voir le Code
+            </a>
+
         </div>
 
+
+        <!-- MEMOIRE DATA -->
+
         <div class="card">
+
             <h2>02. Architecture Data Pipeline (Mémoire)</h2>
-            <div class="tags">ARCHITECTURE / MODELING / DATA ENGINEERING</div>
-            <p>Étude complète et mise en place d'une infrastructure moderne de pipeline de données : ingestion, transformation, modélisation et gouvernance.</p>
-            <a href="Memoire_Architecture_Data_Pipeline.pdf" target="_blank" class="btn">Consulter le Mémoire (PDF)</a>
+
+            <div class="tags">
+                ARCHITECTURE / MODELING / DATA ENGINEERING
+            </div>
+
+            <p>
+                Étude complète et mise en place d'une infrastructure moderne
+                de pipeline de données : ingestion, transformation,
+                modélisation et gouvernance.
+            </p>
+
+            <a
+                href="Memoire_Architecture_Data_Pipeline.pdf"
+                target="_blank"
+                class="btn"
+            >
+                Consulter le Mémoire (PDF)
+            </a>
+
         </div>
+
 
         <div class="footer">
             SYS_DIAG // ONLINE — PORTE DE VERSAILLES 2026
         </div>
+
     </div>
+
 </body>
 </html>
